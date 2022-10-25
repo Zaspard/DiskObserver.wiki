@@ -21,6 +21,9 @@ After the end of the search, in the right part of the window will be formed a li
 ![image](https://user-images.githubusercontent.com/45457436/197678951-038d7add-3457-464a-8a38-46f008ffe9f8.png)
 
 
+***
+
+
 ## Инструкция пользователя
 
 Окно представлено следующей формой:
